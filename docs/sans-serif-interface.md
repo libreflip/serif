@@ -1,5 +1,14 @@
 # sans ↔ serif interface, version 1
 
+> **Superseded – the canonical contract is moving to `libreflip/sans`.**
+> This repository is legacy: the server is ebooklib
+> ([`SasquatchPDX/c-base_book-scanner`](https://github.com/SasquatchPDX/c-base_book-scanner)).
+> The contract moves to `libreflip/sans` as `docs/server-interface.md` and is
+> updated there to v1.1 ([libreflip/sans#83](https://github.com/libreflip/sans/issues/83)).
+> Do not change this file any more. Once the move is merged, this file will be
+> replaced by a pointer to the new location. Until then, the text below (v1)
+> remains the reference.
+
 > **Status:** specification, ready for implementation. Decided with ijon on
 > 2026-11-17. This is the **canonical contract** between `sans` (the
 > scanner's Raspberry Pi application, [`libreflip/sans`](https://github.com/libreflip/sans))
